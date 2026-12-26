@@ -1,0 +1,30 @@
+QLTB-VB (Mini) v1.0.0 - HƯỚNG DẪN
+=================================
+Bản chỉ xem, tra cứu thiết bị và kho trên điện thoại. Không sửa được dữ liệu.
+Không cần cài lại hay sửa phần mềm chính.
+
+A. TRÊN MÁY TÍNH (làm một lần)
+1. Cài Google Drive cho máy tính, đăng nhập tài khoản của mình.
+2. Trong ổ Google Drive, tạo một thư mục, ví dụ "QLTB-DuLieu". KHÔNG chia sẻ thư mục này.
+3. Mở phần mềm chính > menu "Sao lưu & khôi phục" > "Thư mục lưu & tự sao lưu" > "Chọn thư mục sao lưu..." > chọn thư mục vừa tạo, cho phép ghi.
+   Từ đó mỗi lần sửa, phần mềm chính tự ghi tệp QLTB_DuLieu_TucThoi.json vào đây.
+   Lưu ý: việc này đổi nơi lưu của "Tự sao lưu" sang thư mục Drive. Các bản sao lưu cũ vẫn ở thư mục cũ.
+   Không muốn đổi: dùng mục "Sao lưu vào thư mục Drive", Mini đọc được cả gói ZIP đó.
+
+B. ĐƯA MINI LÊN MẠNG (làm một lần, miễn phí)
+1. Vào github.com, tạo kho mới tên "qltb-mini", chọn Public.
+2. Bấm Add file > Upload files, kéo TOÀN BỘ nội dung bên trong thư mục này vào (index.html phải nằm ngoài cùng), bấm Commit.
+3. Settings > Pages > Source: Deploy from a branch > Branch: main, thư mục / (root) > Save. Chờ vài phút.
+Trên mạng chỉ có phần mềm. KHÔNG tải tệp dữ liệu (.json, .zip) lên GitHub.
+
+C. TRÊN IPHONE
+1. Cài ứng dụng Google Drive, đăng nhập. Mở ứng dụng Tệp > Duyệt > ... > Sửa > bật Drive.
+2. Mở địa chỉ Mini bằng Safari > Chia sẻ > Thêm vào MH chính.
+3. Mở Mini TỪ BIỂU TƯỢNG vừa thêm rồi mới nạp dữ liệu (Safari và biểu tượng giữ dữ liệu riêng).
+4. Bấm Nạp dữ liệu > Chọn tệp > Drive > QLTB-DuLieu > QLTB_DuLieu_TucThoi.json.
+5. Nên đặt mã PIN ở mục Dữ liệu.
+
+D. HẰNG NGÀY
+- Góc trên bên phải luôn ghi số liệu lúc nào. Bấm vào đó để cập nhật.
+- Tìm gõ không dấu được: "may in a102".
+- Quên mã PIN hoặc điện thoại dọn mất dữ liệu: nạp lại từ Drive.
